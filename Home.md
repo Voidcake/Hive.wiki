@@ -171,7 +171,7 @@ To fully leverage the data within Hive, the platform incorporates sophisticated 
 - **Trust and Believability Analysis**: The system weaves in trust scores and believability metrics into the graph enrichment process. These scores influence the certainty layer of the knowledge graph, affecting how arguments are presented and prioritized in the collective reasoning process.
 - **Consensus and Divergence Detection**: The platform continuously monitors and analyzes discussions to detect areas of consensus and divergence. This helps users understand where the community agrees, where disagreements lie, and how these dynamics evolve over time.
 
-# **Process Workflow: From Micro to Macro**
+## **Process Workflow: From Micro to Macro**
 
 To better illustrate how users interact with Hive and contribute to the collective sensemaking process, the following workflow is outlined:
 
