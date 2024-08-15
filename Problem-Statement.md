@@ -1,4 +1,4 @@
-# **Problem Statement: The Need for Scalable Collective Problem-Solving Frameworks**
+# **The Need for Scalable Collective Problem-Solving Frameworks**
 
 <aside>
 🔭 In an increasingly interconnected world, our ability to effectively coordinate and solve complex problems is more critical than ever. However, we are often hampered by a range of challenges that undermine our collective efforts. These challenges are rooted in the inherent difficulties of collective action, misaligned incentives, communication barriers, and the undervaluation of public goods. Below, we explore these issues in depth and highlight the pressing need for scalable frameworks that can enhance our capacity for collective problem-solving.
