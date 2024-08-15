@@ -78,7 +78,7 @@ Hive’s richness comes from the dynamic relationships between its core elements
 - **Questions and Argumentative Elements**: Questions can also target specific argumentative elements—such as the validity of a particular premise or the relevance of a piece of evidence—allowing for a more nuanced exploration of the topic at hand.
 - **Interconnected Arguments**: Claims can reference or challenge other claims, premises, or evidence, creating a complex web of interrelated arguments. This interconnectedness enables the system to capture the multifaceted nature of real-world debates and decision-making processes.
 
-## **How It Works**
+# **How It Works**
 
 When a user engages with the Townsquare, they can participate in various ways:
 
