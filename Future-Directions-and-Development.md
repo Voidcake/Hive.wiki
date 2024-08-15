@@ -15,5 +15,5 @@ As the user base grows, Hive will introduce features to support more specialized
 # **Gamification and Incentives:**
 To encourage participation and sustained engagement, Hive will explore the use of gamification elements and incentive structures. These features will reward users for meaningful contributions, such as providing high-quality evidence, crafting well-supported claims, or engaging constructively in debates.
     
-# **Global and Local 
+# **Global and Local:**
 Hive will continue to balance global perspectives with local nuances, ensuring the relevance and adaptability of the knowledge graphs across different cultural and regional contexts.
