@@ -9,7 +9,7 @@ This documentation is intended for a diverse audience, including software develo
 Welcome to the Hive documentation—a comprehensive guide to a collective sensemaking system designed to enhance collaborative, evidence-based decision-making and problem-solving across various domains, including communities, teams, departments, and institutions.
 
 <aside>
-📌 **Note:** This project is currently in its early prototyping stage. This Wiki entry provides a high-level overview of the broader Hive concept. The present prototype is a self-hosted [GQL API](https://graphql.org/) focused on basic collective sensemaking functionalities, with advanced data pipelines, rich UI and decision-making capabilities planned for future iterations.
+📌 **Note:** This project is currently in its early prototyping stage. This Wiki entry provides a high-level overview of the broader Hive concept. The present prototype is a self-hosted [GQL API](https://www.graphql.org) focused on basic collective sensemaking functionalities, with advanced data pipelines, rich UI and decision-making capabilities planned for future iterations.
 
 </aside>
 
