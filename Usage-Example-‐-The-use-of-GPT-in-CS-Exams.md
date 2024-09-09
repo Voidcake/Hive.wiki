@@ -42,3 +42,5 @@ The following inquiry questions the contents of one of the supporting claims, sp
 <img width="700" alt="Screenshot 2024-09-09 at 15 13 27" src="https://github.com/user-attachments/assets/5f304eba-2a0f-4129-9cc5-bd3d383884cd">
 
 ***
+
+Here's the [JSON file of this example](https://github.com/Voidcake/Hive/blob/main/resources/Example_Townsquare_GPT-Exams.json). This file is importable into [Neo4j Bloom](https://neo4j.com/docs/bloom-user-guide/current/).
