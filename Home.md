@@ -8,10 +8,8 @@ This documentation is intended for a diverse audience, including software develo
 
 Welcome to the Hive documentation—a comprehensive guide to a collective sensemaking system designed to enhance collaborative, evidence-based decision-making and problem-solving across various domains, including communities, teams, departments, and institutions.
 
-<aside>
-📌 **Note:** This project is currently in its early prototyping stage. This Wiki entry provides a high-level overview of the broader Hive concept. The present prototype is a self-hosted [GQL API](https://www.graphql.org) focused on basic collective sensemaking functionalities, with advanced data pipelines, rich UI and decision-making capabilities planned for future iterations.
 
-</aside>
+📌 **Note:** This project is currently in its early prototyping stage. This Wiki entry provides a high-level overview of the broader Hive concept. The present prototype is a self-hosted [GQL API](https://graphql.org) focused on basic collective sensemaking functionalities, with advanced data pipelines, rich UI and decision-making capabilities planned for future iterations.
 
 ---
 
@@ -35,7 +33,7 @@ Hive facilitates collective sensemaking by merging divergent viewpoints into a c
 
 ## **3. Content Curation and Pluralistic Fact-Checking**
 
-With tools for AI-guided content summarization, analysis, and collective verification, Hive ensures that knowledge dissemination is accurate, reliable, and contextually relevant.
+With tools for AI-guided content summarization, discourse analysis, and collective verification, Hive ensures that knowledge dissemination is accurate, reliable, and contextually relevant.
 
 ## **4. Crowdsourcing and Community Engagement**
 
@@ -72,10 +70,10 @@ Hive’s dynamic Townsquare and enhanced interaction design foster inclusivity a
 
 Hive’s richness comes from the dynamic relationships between its core elements—Questions, Claims, Premises, and Evidence. These interactions are essential for the process of collective sensemaking:
 
-- **Claims and Premises**: Claims are composed of multiple premises, which are smaller assertions that, together, justify the claim's validity. Premises can be shared across different claims, allowing for a modular approach to argumentation.
+- **Claims and Premises**: Claims are composed of multiple premises, which are smaller assertions that, together, justify the claim's validity. Premises can be shared across different claims, allowing for a modular approach to composing arguments.
 - **Claims and Evidence**: Claims rely on evidence to substantiate the premises that form them. The more robust the evidence, the stronger the claim.
-- **Questions and Claims**: A question in the Townsquare can be addressed by multiple claims, each offering a different perspective or solution. These claims can be analyzed, debated, and refined over time.
-- **Questions and Argumentative Elements**: Questions can also target specific argumentative elements—such as the validity of a particular premise or the relevance of a piece of evidence—allowing for a more nuanced exploration of the topic at hand.
+- **Questions and Claims**: A question in the Townsquare can be addressed by multiple claims, each offering a different perspective or answer to the given question. These claims can be analyzed, debated, and refined over time.
+- **Questions and Argumentative Elements**: Questions can also target specific argumentative elements or the interconnection thereof—such as the validity of a particular premise or the relevance of a piece of evidence—allowing for a more nuanced exploration of the topic at hand.
 - **Interconnected Arguments**: Claims can reference or challenge other claims, premises, or evidence, creating a complex web of interrelated arguments. This interconnectedness enables the system to capture the multifaceted nature of real-world debates and decision-making processes.
 
 # **How It Works**
@@ -90,7 +88,7 @@ When a user engages with the Townsquare, they can participate in various ways:
 
 # **Interaction Design and Data Pipeline [WIP]**
 
-> To facilitate a more robust and user-friendly experience, Hive integrates cutting-edge interaction design and data pipeline features. These elements are designed to enhance the system’s capacity for real-time sensemaking, dynamic reasoning, and personalized knowledge exploration.
+> To facilitate a more robust and user-friendly experience, Hive plans to integrate cutting-edge interaction design and data pipeline features. These elements are designed to enhance the system’s capacity for real-time sensemaking, dynamic reasoning, and personalized knowledge exploration.
 > 
 
 ## **LLM Interview and Assisted Reasoning**
@@ -101,7 +99,7 @@ When a user engages with the Townsquare, they can participate in various ways:
 ## **Semantic Search and Interactive Retrieval-Augmented Generation (RAG)**
 
 - **Semantic Search Bar**: A powerful search tool that enables users to locate relevant topics, claims, premises, and evidence within the knowledge graph through semantic search, improving access to related content.
-- **Interactive RAG**: This feature allows users to interactively query and retrieve information from the Macro KG and external sources, seamlessly integrating it into their reasoning process.
+- **Interactive RAG**: This feature allows users to interactively query and retrieve information from the [Public Knowledge Graph (Macro KG)](https://github.com/Voidcake/Hive/wiki#1-micro-and-macro-knowledge-graphs-kg) and external sources, seamlessly integrating it into their reasoning process.
 
 ## **Graph Interaction**
 
@@ -113,9 +111,10 @@ When a user engages with the Townsquare, they can participate in various ways:
 To support the complex processes within Hive, a sophisticated data pipeline architecture is employed, facilitating real-time data integration and analysis.
 
 1. **External Data Sources**:
-    - **Data Import Mechanism**: Similar to the "Save to Pocket" feature, users can import and organize content from external accounts and information repositories. This data feeds into the Micro KG, where it is processed and integrated into the user’s reasoning model.
+    - **Data Import Mechanism**: Similar to the "Save to Pocket" feature, users can import and organize content from external accounts and information repositories. This data feeds into a [Personal Knowledge Graph (Micro KG)](https://github.com/Voidcake/Hive/wiki#1-micro-and-macro-knowledge-graphs-kg), where it is processed and integrated into the user’s reasoning model. The initial Micro KG is constructed during the LLM Interviews and the assisted reasoning steps mentioned above.
 2. **Graph Construction and Analysis**:
-    - **Graph Construction**: After pre-processing, the system constructs knowledge graphs by mining arguments, classifying relationships, and performing semantic analysis, including coreference resolution, named entity recognition (NER), and topic modeling.
+    - **Graph Construction**: After pre-processing, the system constructs knowledge graphs by mining arguments, classifying relationships.
+    - **Graph Integration**: The constructed Graph undergoes semantic analysis, including coreference resolution, named entity recognition (NER), and topic modeling with the goal of integrating this knowledge into the Public Knowledge Graph (Macro KG). This involves auto-categorisation and predicting/suggesting links between the new elements from the Micro KG and existing information from the Macro KG.
     - **Graph Enrichment**: The system continuously enriches graphs with new data, weaving trust and believability analysis scores into the certainty layer, and consensus analysis to detect convergence and divergence in arguments.
 3. **Argumentation Framework**:
     - **Toulmin-inspired Framework**: Claims within the graph are structured according to a simplified Toulmin model, with believability inheritance and weighted certainty for premises. The framework supports assumptions, grounds (evidence), and rebuttals, ensuring robust argumentation.
@@ -129,13 +128,13 @@ To support the complex processes within Hive, a sophisticated data pipeline arch
 ## **1. Micro and Macro Knowledge Graphs (KG)**
 
 - **`Micro KG`**
-    - **Micro Graph (mG)**: Represents individual reasoning processes, enriched by data imports and automated reasoning tools.
+    - **Micro Graph**: Represents individual reasoning processes, enriched by data imports and automated reasoning tools.
     - **Personal Knowledge Representation**: Each user’s Micro KG reflects their individual perspectives, understandings, and mental models. It evolves as the user engages with the system, integrating personal insights, imported data, and AI-assisted reasoning.
     - **Customization**: Users can tailor their Micro KG by importing data from various sources (e.g., social media, news feeds, academic papers) and organizing it according to their preferences and needs.
 - **`Macro KG`**
-    - **Macro Graph (MG)**: Represents collective reasoning, where Micro Graphs can be merged, compared, and integrated to form a broader consensus.
+    - **Macro Graph**: Represents collective reasoning, where Micro Graphs can be merged, compared, and integrated to form a broader consensus.
     - **Collective Knowledge Integration**: The Macro KG serves as a public knowledge repository, integrating insights from various Micro KGs and representing a broader consensus. It is constantly updated with new contributions, validated by the community and AI tools.
-    - **Dynamic Interaction**: Users can interact with the Macro KG by querying it for information, contributing new insights, or challenging existing claims. The Macro KG’s dynamic nature allows it to adapt to new information and evolving debates.
+    - **Dynamic Interaction**: Users can interact with the Macro KG by querying it for information, importing information into the Micro KG for further reasoning, contributing new insights, or challenging existing claims. The Macro KG’s dynamic nature allows it to adapt to new information and evolving debates.
 
 ## **2. Townsquare**
 
@@ -151,10 +150,10 @@ To support the complex processes within Hive, a sophisticated data pipeline arch
 ## **4. Crowdsourcing and Community Features**
 
 - **Leveraging Collective Intelligence**
-    - **Crowdsourcing Mechanisms**: Hive encourages users to contribute their knowledge and insights, enriching the collective knowledge base. This includes participating in fact-checking, providing evidence, and refining arguments.
-    - **Specialized Sub-Communities**: As Hive grows, specialized sub-communities can form within the platform, focusing on specific topics or disciplines. These communities can engage in deeper, more focused discussions, contributing to the broader Macro KG.
+    - **Crowdsourcing Mechanisms**: Hive encourages users to contribute their knowledge and insights, enriching the collective knowledge base. This includes participating in fact-checking, providing evidence, and refining arguments. Hive offers features that highlight areas that need contributions most: points of contention, central and influential/foundational information with lacking evidence, highly questioned areas with high uncertainty, etc.
+    - **Specialised Sub-Communities**: As Hive grows, specialized sub-communities can form within the platform, focusing on specific topics or disciplines. These communities can engage in deeper, more focused discussions, contributing to the broader Macro KG.
 - **Gamification and Incentives**
-    - **Participation Rewards**: To sustain engagement, Hive introduces gamification elements that reward users for meaningful contributions, such as providing high-quality evidence or engaging constructively in debates. Incentives may include recognition, badges, or tangible rewards.
+    - **Participation Rewards and dynamic incentivisation**: To sustain engagement, Hive introduces gamification elements that reward users for meaningful contributions, such as providing high-quality evidence or engaging constructively in debates. Incentives may include recognition, badges, or tangible rewards. The rewards are proportional to the value provided. Rewards & incentives are crowdsourced and are offered in the form of bounties creating a competitive, dynamic environment for truth-seeking.
 
 ## **5. Real-Time Sensemaking Tools**
 
