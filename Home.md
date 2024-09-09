@@ -15,7 +15,9 @@ Welcome to the Hive documentation—a comprehensive guide to a collective sensem
 
 > **Hive - Townsquare 2.0**
 
-Hive is an innovative platform designed to tackle the complexities of collective problem-solving through a structured, evidence-based approach to decision-making. By leveraging the power of collaborative sensemaking, Hive enables communities, teams, and institutions to navigate intricate challenges more effectively. It aims to solve collective-action problems and coordination bottlenecks which are discussed with more detail in the [problem statement](https://github.com/Voidcake/Hive/wiki/Problem-Statement) the project aims to tackle.
+Hive is an innovative platform designed to tackle the complexities of collective problem-solving through a structured, evidence-based approach to decision-making. By leveraging the power of collaborative sensemaking, Hive enables communities, teams, and institutions to navigate intricate challenges more effectively. 
+
+The project aims to solve coordination bottlenecks, collective-action problems and other similar problems which are further discussed with more detail in the [problem statement](https://github.com/Voidcake/Hive/wiki/Problem-Statement) section of the wiki.
 
 The platform fosters enhanced coordination, aligns incentives, and ensures the proper valuation of public goods, all while promoting empathy and engagement among participants. 
 
