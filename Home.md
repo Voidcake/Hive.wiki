@@ -90,10 +90,11 @@ When a user engages with the Townsquare, they can participate in various ways:
 
 To demonstrate and clarify these concepts, refer to this wiki page of a concise [example Townsquare of a hypothetical University](https://github.com/Voidcake/Hive/wiki/Usage-Example-%E2%80%90-The-use-of-GPT-in-CS-Exams).
 
+***
+
 # **Interaction Design and Data Pipeline [WIP]**
 
 > To facilitate a more robust and user-friendly experience, Hive plans to integrate cutting-edge interaction design and data pipeline features. These elements are designed to enhance the system’s capacity for real-time sensemaking, dynamic reasoning, and personalized knowledge exploration.
-> 
 
 ## **LLM Interview and Assisted Reasoning**
 
