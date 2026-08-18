@@ -1,0 +1,1 @@
+Hive is a preserved academic prototype. Technical pages were verified against repository commit [a3f5f9e](https://github.com/Voidcake/Hive/commit/a3f5f9e). Please report documentation problems through [GitHub Issues](https://github.com/Voidcake/Hive/issues).
